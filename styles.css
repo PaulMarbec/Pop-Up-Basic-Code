@@ -1,0 +1,110 @@
+* {
+    background-color: #fafafa;
+    color: #333;
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+    --normal-border: 1px solid black;  
+    --hover-border: 1px solid #333;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    transition: all 0.3 ease;
+}
+#main-content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    transition: filter 0.5s ease;
+}
+h1 {
+    font-size: 2em;
+    font-weight: 750;
+    margin-top: 4%;
+    margin-bottom: 15px;
+}
+.inputs {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 15px;
+    padding: 20px;
+    border: #333 1px solid;
+    border-radius: 2px;
+}
+.inputs legend {
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.inputs input {
+    padding: 10px;
+    border: var(--normal-border);
+    transition: all 0.7s ease;;
+}
+.inputs input:hover {
+    border: var(--hover-border);
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+#open-popup {
+    padding: 10px 20px;
+    border: var(--normal-border);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#open-popup:hover {
+    background-color: #333;
+    color: whitesmoke;
+    border: var(--hover-border);
+    transform: scale(1.05);
+}
+#popup {
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: auto 0;
+    border: 3px solid #333;
+    color: white;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: #333 0px 0px 7px;
+    transition: all 0.3s ease;
+    min-width: 250px;
+    min-height: 75px;
+}
+#popup:hover {
+    top: 48%;
+    box-shadow: #333 0px 0px 10px;
+}
+#close-button {
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: black;
+    box-shadow: #333 0px 0px 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#close-button:hover {
+    background-color: #333;
+    color: white;
+}
